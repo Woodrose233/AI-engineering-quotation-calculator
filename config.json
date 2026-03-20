@@ -1,0 +1,21 @@
+{
+  "labor": {
+    "mode": "formula",
+    "value": 500,
+    "formula": "total * 0.15"
+  },
+  "transport": {
+    "mode": "fixed",
+    "value": 1200,
+    "formula": "total * 0.05"
+  },
+  "materials": [
+    
+  ],
+  "ai": {
+    "provider": "",
+    "apiKey": "",
+    "baseUrl": "",
+    "model": ""
+  }
+}

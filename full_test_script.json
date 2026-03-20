@@ -1,0 +1,14 @@
+[
+  { "cmd": "GET_SUMMARY" },
+  { "cmd": "SET_NAME", "params": { "name": "全接口深度测试方案" } },
+  { "cmd": "ADD_MATERIAL", "params": { "name": "LLM专用耗材", "price": 888 } },
+  { "cmd": "GET_MATERIALS" },
+  { "cmd": "SET_CONFIG", "params": { "labor": { "mode": "percentage", "value": 0.2 } } },
+  { "cmd": "CLEAR_ITEMS" },
+  { "cmd": "QUICK_ADD", "params": { "name": "LLM专用耗材", "spec": 10 } },
+  { "cmd": "QUICK_ADD", "params": { "name": "大理石", "spec": 50 } },
+  { "cmd": "UPDATE_ITEM", "params": { "index": 1, "updates": { "spec": 55, "remark": "调整后的规格" } } },
+  { "cmd": "GET_ITEMS" },
+  { "cmd": "DELETE_ITEM", "params": { "index": 2 } },
+  { "cmd": "SAVE_SCHEME" }
+]

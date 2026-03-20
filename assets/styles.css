@@ -1,0 +1,70 @@
+[v-cloak] { display: none; }
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 50;
+    max-height: 200px;
+    overflow-y: auto;
+}
+.dropdown:hover .dropdown-content { display: block; }
+
+/* 打印样式优化 */
+@media print {
+    header, footer, .no-print, button, input[type="file"], .script-panel, section:last-child {
+        display: none !important;
+    }
+    body {
+        background-color: white !important;
+        padding: 0 !important;
+    }
+    main {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .container {
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+    }
+    section {
+        width: 100% !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+    table {
+        border-collapse: collapse !important;
+    }
+    th, td {
+        border: 1px solid #e5e7eb !important;
+        padding: 8px !important;
+    }
+    .grand-total-print {
+        display: flex !important;
+        justify-content: flex-end;
+        margin-top: 20px;
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+}
+.grand-total-print { display: none; }
+
+/* Vue 过渡动画 */
+.fade-enter-active, .fade-leave-active {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.fade-enter-from, .fade-leave-to {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+.animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+}

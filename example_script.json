@@ -1,0 +1,66 @@
+[
+  {
+    "cmd": "SET_NAME",
+    "params": {
+      "name": "现代简约风格装修方案 (全屋)"
+    }
+  },
+  {
+    "cmd": "SET_CONFIG",
+    "params": {
+      "labor": {
+        "mode": "formula",
+        "formula": "total * 0.15 + 3000"
+      },
+      "transport": {
+        "mode": "fixed",
+        "value": 800
+      }
+    }
+  },
+  {
+    "cmd": "CLEAR_ITEMS"
+  },
+  {
+    "cmd": "QUICK_ADD",
+    "params": {
+      "name": "木地板",
+      "spec": 85,
+      "remark": "主卧及次卧"
+    }
+  },
+  {
+    "cmd": "QUICK_ADD",
+    "params": {
+      "name": "瓷砖",
+      "spec": 45,
+      "remark": "厨卫地面"
+    }
+  },
+  {
+    "cmd": "ADD_ITEM",
+    "params": {
+      "material": "定制衣柜",
+      "spec": 12,
+      "unitPrice": 1200,
+      "remark": "全屋定制部分"
+    }
+  },
+  {
+    "cmd": "ADD_ITEM",
+    "params": {
+      "material": "断桥铝窗户",
+      "spec": 18,
+      "unitPrice": 850,
+      "remark": "阳台封窗"
+    }
+  },
+  {
+    "cmd": "QUICK_ADD",
+    "params": {
+      "name": "水泥",
+      "spec": 50,
+      "remark": "辅材基建"
+    }
+  }
+]
